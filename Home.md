@@ -1,1 +1,1 @@
-Welcome to the dripcamp wiki!
+Welcome to the Dripcamp wiki!
