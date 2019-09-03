@@ -37,7 +37,7 @@ entities: {
 	reviews: {
 		2: {
 			id: 2,
-			userId: 29,
+			authorId: 29,
 			locationId: 2,
 			recommended: true,
 			body: "We had a great time. Hiking the trails was awesome!"
