@@ -24,8 +24,8 @@
 | imageUrls     | array     | not null                       |
 
 * ```hostId``` references ```users```
-* reviewIds references reviews
-* index on hostId
+* ```reviewIds``` references ```reviews```
+* index on ```hostId```
 
 ### Bookings
 
@@ -40,6 +40,13 @@
 | checkinDate  | datetime  | not null                       |
 | ckeckoutDate | datetime  | not null                       |
 
+* ```userId``` references ```users```
+* ```locationId``` references ```locations```
+* ```hostId``` references ```users```
+* index on ```userId```
+* index on ```locationId```
+* index on ```hostId```
+
 ### Reviews
 
 | column name | data type | details                        |
@@ -50,6 +57,11 @@
 | recommended | boolean   | not null, default: false       |
 | body        | text      | not null                       |
 | createdAt   | datetime  | not null                       |
+
+* ```authorId``` references ```users```
+* ```locationId``` references ```locations```
+* index on ```authorId```
+* index on ```locationId```
 
 ### Users
 
@@ -66,3 +78,8 @@
 | password_digest | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
+* ```reviewIds``` references ```reviews```
+* ```hostedLocations``` references ```locations```
+* index on ```email, unique: true```
+* index on ```session_token, unique: true```
