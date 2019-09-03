@@ -56,7 +56,8 @@ entities: {
 		}
 	},
 	ui: {
-		loading: true/false
+		loading: true/false,
+                modal: true,
 		reviewSorting: ["recent", "best"]
 	},
 	errors: {
