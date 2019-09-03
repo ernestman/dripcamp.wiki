@@ -23,7 +23,7 @@
 | description   | text      | not null                       |
 | imageUrls     | array     | not null                       |
 
-* hostId references users
+* ```hostId``` references ```users```
 * reviewIds references reviews
 * index on hostId
 
