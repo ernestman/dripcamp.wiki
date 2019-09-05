@@ -21,7 +21,6 @@
 | activities    | array     | not null                       |
 | terrain       | array     | not null                       |
 | description   | text      | not null                       |
-| imageUrls     | array     | not null                       |
 
 * ```hostId``` references ```users```
 * ```reviewIds``` references ```reviews```
@@ -73,7 +72,6 @@
 | email           | string    | not null, indexed, unique |
 | reviewIds       | array     | not null, foreign_key     |
 | hostedLocations | array     | not null, foreign key     |
-| iconImgUrl      | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | created_at      | datetime  | not null                  |
