@@ -1,6 +1,6 @@
 # Dripcamp Schema
 
-### Locations
+### ```locations```
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -26,7 +26,7 @@
 * ```reviewIds``` references ```reviews```
 * index on ```hostId```
 
-### Bookings
+### ```bookings```
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -46,7 +46,7 @@
 * index on ```locationId```
 * index on ```hostId```
 
-### Reviews
+### ```reviews```
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -62,7 +62,7 @@
 * index on ```authorId```
 * index on ```locationId```
 
-### Users
+### ```users```
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
