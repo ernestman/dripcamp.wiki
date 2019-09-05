@@ -33,7 +33,7 @@
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
 | userId       | integer   | not null, indexed, foreign key |
-| locationId   | string    | not null, indexed, foreign key |
+| locationId   | integer   | not null, indexed, foreign key |
 | hostId       | integer   | not null, indexed, foreign key |
 | bookedPrice  | integer   | not null                       |
 | numGuests    | integer   | not null                       |
