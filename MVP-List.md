@@ -13,7 +13,7 @@
 ### 4. Locations
 * users can search for locations to book
 * locations display information about the site (amenities, price, location, etc.)
-*
+
 ### 5. Bookings
 * only logged in users can make bookings
 
