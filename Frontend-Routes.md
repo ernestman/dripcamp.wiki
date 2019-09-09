@@ -7,6 +7,8 @@
         * (main components)
         * ```Footer```
 
+These routes will be defined in App and will render certain components between ```NavBar``` and ```Footer```
+
 * ```/```
     * ```Splash```
 
