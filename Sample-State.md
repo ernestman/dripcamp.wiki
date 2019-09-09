@@ -4,7 +4,7 @@
 		locations: {
 			2: {
 				id: 2,
-				hostId: 17
+				hostId: 17,
 				parkName: "Bullfrog Pond Campground",
 				price: 35,
 				maxOccupants: 8,
@@ -19,8 +19,7 @@
 				amenities: ["potable water", "kitchen", "bins"],
 				activities: ["biking", "hiking", "wildlife watching"],
 				terrain: ["forest", "redwoods", "river/stream"],
-				description: "Located in Austin Creek State Recreation Area!",
-				imageUrls: ["...", "....", "....."]
+				description: "Located in Austin Creek State Recreation Area!"
 			}
 		},
 		bookings: {
@@ -28,7 +27,7 @@
 				id: 21,
 				userId: 13,
 				locationId: 2,
-				hostId: 17
+				hostId: 17,
 				bookedPrice: 35,
 				numGuests: 4,
 				checkinDate: 09/02/2019,
@@ -41,7 +40,7 @@
 				authorId: 29,
 				locationId: 2,
 				recommended: true,
-				body: "We had a great time. Hiking the trails was awesome!"
+				body: "We had a great time. Hiking the trails was awesome!",
 				createdAt: 07/12/2017
 			}
 		},
@@ -51,7 +50,7 @@
 				firstName: "Ernie",
 				lastName: "Man",
 				email: "ernestjunman@gmail.com",
-				ReviewIds: [79, 126, 30],
+				reviewIds: [79, 126, 30],
 				hostedLocations: [39],
 				iconImgUrl: "/pictures/ernie"
 			}
@@ -67,7 +66,7 @@
 			login: ["Incorrect email/password"],
 			checkInDate: ["Checkin date is unavailable"]
 		},
-	session: { currentUser: 98 }
+	session: { currentUserId: 98 }
 }
 
 ```
