@@ -1,5 +1,12 @@
 # Frontend Routes
 
+### Components:
+* ```Root```
+    * ```App```
+        * ```NavBar```
+        * (main components)
+        * ```Footer```
+
 * ```/```
     * ```Splash```
 
@@ -14,6 +21,7 @@
 
 * ```/locations/:id```
     * ```LocationShow```
+        * locations component will render the review form
 
 * ```/bookings/new```
     * ```BookingsForm```
