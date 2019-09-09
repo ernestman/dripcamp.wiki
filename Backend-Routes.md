@@ -5,7 +5,7 @@
 
 ## ```users```
 * ```POST /api/users``` - allows users to sign up
-* ```SHOW /api/users/:id``` - shows current user's show page
+* ```GET /api/users/:id``` - shows current user's show page
     * user show page will have show, create, update, and delete for bookings
 
 ## ```session```
