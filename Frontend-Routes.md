@@ -23,12 +23,16 @@ These routes will be defined in App and will render certain components between `
     * ```BookingIndex```
         * ```BookIndexItem```
     * ```BookingForm```
-        * create/update/destroy
+        * update/destroy
 
 * ```/locations```
     * ```LocationIndex```
 
 * ```/locations/:id```
     * ```LocationShow```
+        * ```BookingCreateForm```
+        * ```ReviewCreateForm```
+        * ```ReviewIndex```
         * locations component will render the review form
         * locations component will show index of reviews
+
