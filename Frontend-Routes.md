@@ -18,21 +18,17 @@ These routes will be defined in App and will render certain components between `
 * ```/signup```
     * ```SignupForm```
 
+* ```/users/:userId```
+    * ```ProfileComponent```
+    * ```BookingIndex```
+        * ```BookIndexItem```
+    * ```BookingForm```
+        * create/update/destroy
+
 * ```/locations```
     * ```LocationIndex```
 
 * ```/locations/:id```
     * ```LocationShow```
         * locations component will render the review form
-
-* ```/bookings/new```
-    * ```BookingsForm```
-
-* ```/bookings/:bookingId```
-    * ```BookingsShow```
-
-* ```/bookings/:bookingId/edit```
-    * ```BookingsEdit```
-
-* ```/bookings/:bookingId/delete```
-    * ```BookingsDelete```
+        * locations component will show index of reviews
