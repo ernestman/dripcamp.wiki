@@ -1,5 +1,5 @@
 # HTML
-    * ```GET /``` ```StaticPagesController#root```
+* ```GET /```
 # API Endpoints
 
 ## ```users```
