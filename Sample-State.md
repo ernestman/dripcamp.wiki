@@ -50,9 +50,9 @@
 				firstName: "Ernie",
 				lastName: "Man",
 				email: "ernestjunman@gmail.com",
+				zipcode: 94111,
 				reviewIds: [79, 126, 30],
-				hostedLocations: [39],
-				iconImgUrl: "/pictures/ernie"
+				hostedLocation: 39
 			}
 		}
 	},
