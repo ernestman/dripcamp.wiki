@@ -1,5 +1,28 @@
 # Dripcamp Schema
 
+### ```users```
+
+| column name            | data type | details                   |
+|------------------------|-----------|---------------------------|
+| ```id```               | integer   | not null, primary key     |
+| ```first_name```       | string    | not null                  |
+| ```last_name```        | string    | not null                  |
+| ```email```            | string    | not null, indexed, unique |
+| ```zipcode```          | integer   |                           | 
+| ```review_ids```       | array     | not null, foreign_key     |
+| ```session_token```    | string    | not null, indexed, unique |
+| ```password_digest```  | string    | not null                  |
+| ```created_at```       | datetime  | not null                  |
+| ```updated_at```       | datetime  | not null                  |
+
+* ```review_ids``` references ```reviews```
+* ```hosted_locations``` references ```locations```
+* index on ```email, unique: true```
+* index on ```session_token, unique: true```
+* `has_many` reviews
+* `has_many` bookings
+* `has_one` hosted_locations
+
 ### ```locations```
 
 | column name          | data type | details                        |
@@ -7,6 +30,7 @@
 | ```id```             | integer   | not null, primary key          |
 | ```host_id```        | integer   | not null, indexed, foreign key |
 | ```park_name```      | string    | not null                       |
+| ```location_name```  | string    | not null                       |
 | ```price```          | float     | not null                       |
 | ```longitude```      | float     | not null                       |
 | ```latitude```       | float     | not null                       |
@@ -24,29 +48,33 @@
 | ```terrain```        | array     | not null                       |
 | ```description```    | text      | not null                       |
 
-* ```hostId``` references ```users```
-* ```reviewIds``` references ```reviews```
-* index on ```hostId```
+* ```host_id``` references ```users```
+* ```review_ids``` references ```reviews```
+* index on ```host_id```
+* `has_many` reviews
+* `has_many` bookings
+* `belongs_to` user (host)
 
 ### ```bookings```
 
 | column name         | data type | details                        |
 |---------------------|-----------|--------------------------------|
 | ```id```            | integer   | not null, primary key          |
-| ```user_id```       | integer   | not null, indexed, foreign key |
-| ```location_id```   | string    | not null, indexed, foreign key |
+| ```location_id```   | integer   | not null, indexed, foreign key |
 | ```host_id```       | integer   | not null, indexed, foreign key |
 | ```booked_price```  | integer   | not null                       |
 | ```num_guests```    | integer   | not null                       |
 | ```checkin_date```  | datetime  | not null                       |
 | ```checkout_date``` | datetime  | not null                       |
 
-* ```userId``` references ```users```
-* ```locationId``` references ```locations```
-* ```hostId``` references ```users```
-* index on ```userId```
-* index on ```locationId```
-* index on ```hostId```
+* ```user_id``` references ```users```
+* ```location_id``` references ```locations```
+* ```host_id``` references ```users```
+* index on ```user_id```
+* index on ```location_id```
+* index on ```host_id```
+* `belongs_to` user (host)
+* `belongs_to` location
 
 ### ```reviews```
 
@@ -59,27 +87,9 @@
 | ```body```        | text      | not null                       |
 | ```created_at```  | datetime  | not null                       |
 
-* ```authorId``` references ```users```
-* ```locationId``` references ```locations```
-* index on ```authorId```
-* index on ```locationId```
-
-### ```users```
-
-| column name            | data type | details                   |
-|------------------------|-----------|---------------------------|
-| ```id```               | integer   | not null, primary key     |
-| ```first_name```       | string    | not null                  |
-| ```last_name```        | string    | not null                  |
-| ```email```            | string    | not null, indexed, unique |
-| ```review_ids```       | array     | not null, foreign_key     |
-| ```hosted_locations``` | array     | not null, foreign key     |
-| ```session_token```    | string    | not null, indexed, unique |
-| ```password_digest```  | string    | not null                  |
-| ```created_at```       | datetime  | not null                  |
-| ```updated_at```       | datetime  | not null                  |
-
-* ```reviewIds``` references ```reviews```
-* ```hostedLocations``` references ```locations```
-* index on ```email, unique: true```
-* index on ```session_token, unique: true```
+* ```author_id``` references ```users```
+* ```location_id``` references ```locations```
+* index on ```author_id```
+* index on ```location_id```
+* `belongs_to` user (author)
+* `belongs_to` location
