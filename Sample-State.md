@@ -51,8 +51,7 @@
 				lastName: "Man",
 				email: "ernestjunman@gmail.com",
 				zipcode: 94111,
-				reviewIds: [79, 126, 30],
-				hostedLocation: 39
+				reviewIds: [79, 126, 30]
 			}
 		}
 	},
