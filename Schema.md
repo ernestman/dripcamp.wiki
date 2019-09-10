@@ -16,7 +16,6 @@
 | ```updated_at```       | datetime  | not null                  |
 
 * ```review_ids``` references ```reviews```
-* ```hosted_locations``` references ```locations```
 * index on ```email, unique: true```
 * index on ```session_token, unique: true```
 * `has_many` reviews
