@@ -1,6 +1,6 @@
 Welcome to the Dripcamp wiki!
 
-[Dripcamp Live](dripcamp.herokuapp.com)
+[Dripcamp Live](http://dripcamp.herokuapp.com)
 
 * [MVP List](MVP-List)
 * [Schema](Schema)
