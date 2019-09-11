@@ -12,15 +12,15 @@
 * ```POST /api/session``` - login user
 * ```DELETE /api/session``` - logout user
 
-## ```locations```
-* ```GET /api/locations``` - location index 
-* ```GET /api/location/:id``` - location show
-    * location show will render review form
-    * location show will render the reviews index
+## ```campgrounds```
+* ```GET /api/campgrounds``` - campground index 
+* ```GET /api/campground/:id``` - campground show
+    * campground show will render review form
+    * campground show will render the reviews index
 
 ## ```bookings```
 * ```GET /api/bookings``` - bookings index
-* ```POST /api/bookings``` - book a location
+* ```POST /api/bookings``` - book a campground
 * ``` PATCH /api/bookings/:id``` - bookings edit
 * ```DELETE /api/bookings/:id``` - cancel booking
 ## ```reviews```
