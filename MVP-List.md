@@ -11,9 +11,9 @@ Dripcamp, a Hipcamp clone, is an online application that allows users search for
 * users have a currentUser show page that shows their bookings and allows them to create, edit, and delete bookings
 * users can't use certain feature without loggin in (bookings/reviews)
     
-### 3. Locations (09/11/19 3 days)
-* users can search for locations to book
-* locations display information about the site (amenities, price, location, etc.)
+### 3. Campgrounds (09/11/19 3 days)
+* users can search for campgrounds to book
+* campgrounds display information about the site (amenities, price, location, etc.)
 
 ### 4. Bookings (09/14/19 2 days) (main CRUD)
 * only logged in users can make bookings
@@ -26,6 +26,7 @@ Dripcamp, a Hipcamp clone, is an online application that allows users search for
 
 ### 6. Spots Search/Google Maps (09/16/19 2 days)
 * users can find a campground by searching based on location
-* searching a location displays its location on google maps
+* searching a campground displays its location on google maps
 
 ### 7. A production README (09/18/19 0.5 days)
+
