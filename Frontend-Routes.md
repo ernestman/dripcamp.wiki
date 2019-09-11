@@ -26,14 +26,14 @@ These routes will be defined in App and will render certain components between `
         * update/destroy
     * only available when loggin in
 
-* ```/locations```
-    * ```LocationIndex```
+* ```/campgrounds```
+    * ```CampgroundIndex```
 
-* ```/locations/:id```
-    * ```LocationShow```
+* ```/campgrounds/:id```
+    * ```CampgroundShow```
         * ```BookingCreateForm```
         * ```ReviewCreateForm```
         * ```ReviewIndex```
-        * locations component will render the review form
-        * locations component will show index of reviews
+        * campgrounds component will render the review form
+        * campgrounds component will show index of reviews
 
