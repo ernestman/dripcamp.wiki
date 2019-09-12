@@ -1,33 +1,40 @@
 ```javascript
 {
 	entities: {
-		locations: {
+		campgrounds: {
 			2: {
 				id: 2,
 				hostId: 17,
-				parkName: "Bullfrog Pond Campground",
-				price: 35,
-				maxOccupants: 8,
+				name: "Cedar Arms Campground",
+				location: "Seattle",
+				price: 50,
+				latitude: 1.123456,
+				longitude: 1.123456,
 				minNights: 1,
-				reviewIds: [2, 6, 11, 16],
-				bringTent: true,
-				bringVehicles: false,
-				cabinProvided: false,
-				toilet: true,
-				pets: true,
+				maxGuests: 6,
+				numSites: 4,
+				cabin: false,
+				parking: true,
 				campfires: false,
-				amenities: ["potable water", "kitchen", "bins"],
+				toilets: true,
+				pets: true,
+				wifi: false,
+				bins: true,
+				potableWater: false,
+				showers: true,
+				picnicTable: false,
+				kitchen: false,
 				activities: ["biking", "hiking", "wildlife watching"],
-				terrain: ["forest", "redwoods", "river/stream"],
+				checkinTime: "After 2pm",
+				checkoutTime: "Before 11am",
 				description: "Located in Austin Creek State Recreation Area!"
 			}
 		},
 		bookings: {
 			21: {
 				id: 21,
+				campgroundId: 2,
 				userId: 13,
-				locationId: 2,
-				hostId: 17,
 				bookedPrice: 35,
 				numGuests: 4,
 				checkinDate: 09/02/2019,
@@ -38,7 +45,7 @@
 			2: {
 				id: 2,
 				authorId: 29,
-				locationId: 2,
+				campgroundId: 2,
 				recommended: true,
 				body: "We had a great time. Hiking the trails was awesome!",
 				createdAt: 07/12/2017
@@ -50,8 +57,7 @@
 				firstName: "Ernie",
 				lastName: "Man",
 				email: "ernestjunman@gmail.com",
-				zipcode: 94111,
-				reviewIds: [79, 126, 30]
+				zipcode: 94111
 			}
 		}
 	},
