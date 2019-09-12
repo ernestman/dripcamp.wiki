@@ -30,8 +30,8 @@
 | `name`           | string    | not null                       |
 | `location`       | string    | not null                       |
 | `price`          | float     | not null                       |
-| `longitude`      | float     | not null                       |
 | `latitude`       | float     | not null                       |
+| `longitude`      | float     | not null                       |
 | `min_nights`     | integer   | not null                       |
 | `max_occupants`  | integer   | not null                       |
 | `num_sites`      | integer   | not null                       |
