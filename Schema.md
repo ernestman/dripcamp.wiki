@@ -33,10 +33,10 @@
 | `latitude`       | float     | not null                       |
 | `longitude`      | float     | not null                       |
 | `min_nights`     | integer   | not null                       |
-| `max_occupants`  | integer   | not null                       |
+| `max_guests`     | integer   | not null                       |
 | `num_sites`      | integer   | not null                       |
-| `lodging`        | string    | not null                       |
-| `get_to`         | string    | not null                       |
+| `cabin`          | boolean   | not null                       |
+| `parking`        | boolean   | not null                       |
 | `campfires`      | boolean   | not null, default: false       |
 | `toilets`        | boolean   | not null, default: false       |
 | `pets`           | boolean   | not null, default: false       |
@@ -57,8 +57,8 @@
 * `has_many` reviews
 * `has_many` bookings
 * `belongs_to` user (host)
-* `lodging` can only be ("tents", "cabin")
-* `get_to` can only be ("park", "walk")
+* `cabin` true => "cabin, false => "tents"
+* `get_to` true => "park", false => "walk_to"
 * `location` is area campground belongs to ("Seattle", "San Francisco", etc)
 * `activities` is an array that can only include certain values ("biking", "hiking", "fishing", etc)
 * `checkin_time` and `checkout_time` is time of day to check in/out ("after 12pm", "before 2pm")
@@ -69,20 +69,19 @@
 |-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key          |
 | `campground_id` | integer   | not null, indexed, foreign key |
-| `host_id`       | integer   | not null, indexed, foreign key |
+| `user_id`       | integer   | not null, indexed, foreign key |
 | `booked_price`  | integer   | not null                       |
 | `num_guests`    | integer   | not null                       |
 | `checkin_date`  | datetime  | not null                       |
 | `checkout_date` | datetime  | not null                       |
 
-* `user_id` references `users`
 * `campground_id` references `campgrounds`
-* `host_id` references `users`
+* `user_id` references `users`
 * index on `user_id`
 * index on `campground_id`
 * index on `host_id`
-* `belongs_to` user (host)
 * `belongs_to` campground
+* `belongs_to` user (bookee)
 
 ### ```reviews```
 
