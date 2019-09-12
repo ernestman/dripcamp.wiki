@@ -24,7 +24,7 @@ These routes will be defined in App and will render certain components between `
         * ```BookIndexItem```
     * ```BookingForm```
         * update/destroy
-    * only available when loggin in
+    * only available when logged in
 
 * ```/campgrounds```
     * ```CampgroundIndex```
