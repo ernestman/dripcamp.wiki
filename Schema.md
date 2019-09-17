@@ -73,12 +73,13 @@
 | `num_guests`    | integer   | not null                       |
 | `checkin_date`  | datetime  | not null                       |
 | `checkout_date` | datetime  | not null                       |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
 * `campground_id` references `campgrounds`
 * `user_id` references `users`
 * index on `user_id`
 * index on `campground_id`
-* index on `host_id`
 * `belongs_to` campground
 * `belongs_to` user (bookee)
 
